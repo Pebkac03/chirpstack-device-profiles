@@ -7,6 +7,14 @@ which regions are supported, if the device supports Class-B or Class-C, etc...
 The aim is to build a complete list of LoRaWAN device-profiles that then can
 be imported by ChirpStack or potentially any other LNS.
 
+## Differences to upstream
+This fork aims to add three things:
+1. Python versions of codec js-files.
+2. Tooling and tests to add, compare, and create summarize of the status of python codecs.
+3. Tooling to package the repo into a Python library.
+
+The fork is in its infancy, check commits to see status. Milestones might be added here in the future to keep track of progress.
+
 ## Importing into ChirpStack
 
 Example command:
