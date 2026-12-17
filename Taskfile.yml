@@ -1,0 +1,41 @@
+version: "3"
+
+tasks:
+  serve:
+    cmds:
+      - docker pull --platform=linux/amd64 chirpstack/chirpstack-device-profiles:latest
+      - task: serve:unix
+      - task: serve:windows
+
+  serve:unix:
+    platforms: [linux, darwin]
+    cmds:
+      - docker run --rm -u $(id -u):$(id -g) -p 8090:8090 -v "$(pwd):/chirpstack-device-profiles" chirpstack/chirpstack-device-profiles:latest -p /chirpstack-device-profiles
+
+  serve:windows:
+    platforms: [windows]
+    cmds:
+      - docker run --rm -p 8090:8090 -v "{{.ROOT_DIR}}:/chirpstack-device-profiles" chirpstack/chirpstack-device-profiles:latest -p /chirpstack-device-profiles
+
+  build:
+    dir: interface
+    cmds:
+      - make api ui release-amd64
+    platforms: [linux, darwin]
+
+  dev-shell:
+    cmds:
+      - nix-shell
+    platforms: [linux, darwin]
+
+  test:
+    dir: interface
+    cmds:
+      - make api ui
+      - cargo run run-tests
+    platforms: [linux, darwin]
+
+  dev-dependencies:
+    cmds:
+      - cargo install cross --git https://github.com/cross-rs/cross --rev c7dee4d008475ce1c140773cbcd6078f4b86c2aa --locked
+    platforms: [linux, darwin]
