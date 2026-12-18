@@ -2,7 +2,7 @@
         "name": "Test 1",
         "input": {
             "fPort": 133,
-            "bytes": [0xFB, 0xFE, 0x7F]
+            "bytes": [251, 254, 127]
         },
         "expected": {
             "data": {
@@ -18,7 +18,7 @@
         "name": "Test 2",
         "input": {
             "fPort": 149,
-            "bytes": [0x44, 0x0C]
+            "bytes": [68, 12]
         },
         "expected": {
             "data": {
@@ -33,7 +33,7 @@
         "name": "Test 3",
         "input": {
             "fPort": 130,
-            "bytes": [0x86, 0x82, 0x33, 0x03, 0x69, 0x0F, 0x01, 0x06, 0x85, 0x33, 0x03, 0x69, 0x0F, 0x00]
+            "bytes": [134, 130, 51, 3, 105, 15, 1, 6, 133, 51, 3, 105, 15, 0]
         },
         "expected": {
             "data": {
@@ -57,15 +57,15 @@
         "name": "Test 4",
         "input": {
             "fPort": 152,
-            "bytes": [0x78, 0x04, 0xF9, 0x7A, 0x1C, 0x00, 0x97, 0x30, 0x60, 0x55]
+            "bytes": [120, 4, 249, 122, 28, 0, 151, 48, 96, 85]
         },
         "expected": {
             "data": {
-                "cfg_app_crc": 0x0478,
-                "cfg_net_crc": 0x7AF9,
-                "cfg_frames_crc": 0x001C,
-                "cfg_data_crc": 0x3097,
-                "cfg_rules_crc": 0x5560
+                "cfg_app_crc": 1144,
+                "cfg_net_crc": 31481,
+                "cfg_frames_crc": 28,
+                "cfg_data_crc": 12439,
+                "cfg_rules_crc": 21856
             },
             "warnings": [],
             "errors": []
@@ -76,9 +76,9 @@
         "name": "Test 5",
         "input": {
             "fPort": 154,
-            "bytes": [0x00, 0x80, 0x1E, 0x91, 0x94, 0x00, 0x93, 0x03, 0x00, 0xC3, 0x92, 0x09, 0xC3, 0x92,
-                0x0A, 0x18, 0x93, 0x03, 0x94, 0x02, 0xD1, 0x01, 0x2C, 0xC2, 0x00, 0x93, 0x03, 0xC3, 0xD2,
-                0x26, 0xBC, 0x26, 0x61
+            "bytes": [0, 128, 30, 145, 148, 0, 147, 3, 0, 195, 146, 9, 195, 146,
+                10, 24, 147, 3, 148, 2, 209, 1, 44, 194, 0, 147, 3, 195, 210,
+                38, 188, 38, 97
             ]
         },
         "expected": {
@@ -98,7 +98,7 @@
         "name": "Test 6",
         "input": {
             "fPort": 129,
-            "bytes": [0xF8, 0x16, 0x27, 0x12, 0xE4]
+            "bytes": [248, 22, 39, 18, 228]
         },
         "expected": {
             "data": {
@@ -120,10 +120,10 @@
         "name": "Test 7",
         "input": {
             "fPort": 129,
-            "bytes": [0xF2, 0x16, 0x2C, 0x00, 0x80, 0x81, 0x06, 0x01, 0x00, 0x00, 0x00, 0x0F, 0x00, 0x84, 0x00,
-                0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x8F, 0x00, 0x00, 0x81, 0x00, 0x00, 0x02, 0x00,
-                0x00, 0x33, 0x65, 0x63, 0x32, 0x38, 0x35, 0x81, 0x48, 0x4B, 0x35, 0x30, 0x31, 0x53, 0x41, 0x4B,
-                0x52, 0x43, 0x4A
+            "bytes": [242, 22, 44, 0, 128, 129, 6, 1, 0, 0, 0, 15, 0, 132, 0,
+                0, 0, 0, 0, 0, 0, 0, 0, 143, 0, 0, 129, 0, 0, 2, 0,
+                0, 51, 101, 99, 50, 56, 53, 129, 72, 75, 53, 48, 49, 83, 65, 75,
+                82, 67, 74
             ]
         },
         "expected": {
@@ -160,7 +160,7 @@
         "name": "Test 8",
         "input": {
             "fPort": 129,
-            "bytes": [0x10, 0x1B, 0x01, 0x5F, 0b01001101]
+            "bytes": [16, 27, 1, 95, 77]
         },
         "expected": {
             "data": {
@@ -182,7 +182,7 @@
         "name": "Test 9",
         "input": {
             "fPort": 130,
-            "bytes": [0x86, 0x67, 0xC7, 0x81, 0x69, 0x1C, 0x00, 0x85, 0x67, 0xC7, 0x81, 0x69, 0x6B, 0x06, 0x01, 0x00, 0x00, 0x00, 0x0A, 0x11]
+            "bytes": [134, 103, 199, 129, 105, 28, 0, 133, 103, 199, 129, 105, 107, 6, 1, 0, 0, 0, 10, 17]
         },
         "expected": {
             "data": {
@@ -209,7 +209,7 @@
         "name": "Test 10",
         "input": {
             "fPort": 133,
-            "bytes": [0xFE, 0xFA, 0x7F]
+            "bytes": [254, 250, 127]
         },
         "expected": {
             "data": {

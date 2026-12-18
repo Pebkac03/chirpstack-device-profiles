@@ -2,7 +2,7 @@
   {
     "name": "Test decode",
     "input": {
-      "bytes": [0x01, 0x1D, 0x5A, 0x78, 0xFA, 0x2C, 0x01, 0xF0, 0x80]
+      "bytes": [1, 29, 90, 120, 250, 44, 1, 240, 128]
     },
     "expected": {
       "data": {

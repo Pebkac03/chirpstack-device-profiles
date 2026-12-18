@@ -2,7 +2,7 @@
   {
     "name": "Test decode Dragino LT-22222-L",
     "input": {
-      "fPort": 0x02,
+      "fPort": 2,
       "bytes": [0,0,0,0,0,0,0,0,60,255,65]
     },
     "expected": {

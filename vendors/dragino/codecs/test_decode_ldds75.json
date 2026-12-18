@@ -2,7 +2,7 @@
   {
     "name": "Test decode Dragino LDDS75",
     "input": {
-      "fPort": 0x02,
+      "fPort": 2,
       "bytes": [13,10,7,233,0,0,0,1]
     },
     "expected": {

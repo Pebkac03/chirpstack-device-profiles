@@ -2,7 +2,7 @@
   {
     "name": "Test decode Dragino LHT65N",
     "input": {
-      "fPort": 0x02,
+      "fPort": 2,
       "bytes": [203,198,0,130,0,242,1,127,255,127,255]
     },
     "expected": {
