@@ -1,0 +1,24 @@
+version: "3"
+
+vars:
+  PROTOC_PATH: ./node_modules/grpc-tools/bin/protoc
+  PROTOC_ARGS: -I=../api --js_out=import_style=commonjs:./src/api/grpc-web --grpc-web_out=import_style=commonjs+dts,mode=grpcwebtext:./src/api/grpc-web/
+
+tasks:
+  release-amd64:
+    cmds:
+      - cross build --target x86_64-unknown-linux-musl --release
+
+  api:
+    dir: ui
+    cmds:
+      - pnpm install
+      - cmd: mkdir -p ./src/api
+        platforms: [linux, darwin, windows]
+      - "{{.PROTOC_PATH}}{{.EXE}} {{.PROTOC_ARGS}} ../api/api.proto"
+
+  ui:
+    dir: ui
+    cmds:
+      - pnpm install
+      - pnpm build
