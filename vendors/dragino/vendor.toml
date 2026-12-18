@@ -1,3 +1,6 @@
+[toml-schema]
+location = "../../schemas/vendor.schema.tosd"
+
 [vendor]
 id = "37c2b72b-2d83-4768-9aab-f5b681b363f9"
 name = "Dragino"

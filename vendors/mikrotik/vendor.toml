@@ -1,3 +1,6 @@
+[toml-schema]
+location = "../../schemas/vendor.schema.tosd"
+
 [vendor]
 id = "51f0874b-49bf-49db-a9f7-9cb0deaa4d52"
 name = "MikroTik"

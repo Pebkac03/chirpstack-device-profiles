@@ -1,3 +1,6 @@
+[toml-schema]
+location = "../../schemas/vendor.schema.tosd"
+
 [vendor]
 id = "45df2b9f-5927-4922-b0cb-a4be597fe2e7"
 name = "Senzemo"

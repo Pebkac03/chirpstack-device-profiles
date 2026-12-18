@@ -1,3 +1,6 @@
+[toml-schema]
+location = "../../schemas/vendor.schema.tosd"
+
 [vendor]
 id = "e90b1a8c-34f9-44a6-816d-31b46ae89605"
 name = "Plenom A/S"

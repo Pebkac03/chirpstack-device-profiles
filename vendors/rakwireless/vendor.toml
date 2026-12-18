@@ -1,3 +1,6 @@
+[toml-schema]
+location = "../../schemas/vendor.schema.tosd"
+
 [vendor]
 id = "cfc5ebf9-0a74-4e2b-a0f3-2a6b372a4918"
 name = "RAKwireless"

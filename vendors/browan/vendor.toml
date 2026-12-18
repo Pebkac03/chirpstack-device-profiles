@@ -1,3 +1,6 @@
+[toml-schema]
+location = "../../schemas/vendor.schema.tosd"
+
 [vendor]
 id = "a782551b-91d3-4aee-b362-afdc91d537a0"
 name = "Browan"

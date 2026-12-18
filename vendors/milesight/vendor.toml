@@ -1,3 +1,6 @@
+[toml-schema]
+location = "../../schemas/vendor.schema.tosd"
+
 [vendor]
 id = "d7dbdd24-766b-4d7e-a7ab-add4c9ef85b0"
 name = "Milesight"

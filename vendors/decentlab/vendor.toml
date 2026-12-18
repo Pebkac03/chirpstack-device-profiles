@@ -1,3 +1,6 @@
+[toml-schema]
+location = "../../schemas/vendor.schema.tosd"
+
 [vendor]
 id = "9394f76a-723b-4a7e-9e78-ed33fac7cad7"
 name = "Decentlab"

@@ -1,3 +1,6 @@
+[toml-schema]
+location = "../../schemas/vendor.schema.tosd"
+
 [vendor]
 id = "261a1f3d-ac17-441a-9c03-0d5e856361ca"
 name = "Sept-S"
