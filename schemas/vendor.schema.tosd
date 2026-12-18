@@ -1,0 +1,26 @@
+[toml-schema]
+version = "1.0.0"
+
+[elements.vendor]
+type = "table"
+
+[elements.vendor.name]
+type = "string"
+
+[elements.vendor.vendor_id]
+type = "integer"
+
+[elements.vendor.ouis]
+type = "array"
+itemtype = "string"
+
+[elements.vendor.devices]
+type = "array"
+itemtype = "string"
+
+[elements.vendor.metadata]
+type = "table"
+
+[elements.vendor.metadata.homepage]
+type = "string"
+# format = "uri"
