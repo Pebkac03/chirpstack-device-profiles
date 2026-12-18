@@ -1,3 +1,6 @@
+[toml-schema]
+location = "../../schemas/vendor.schema.tosd"
+
 [vendor]
 id = "dac78711-5cc1-4682-99bc-e8088a555528"
 name = "YOBIIQ"

@@ -1,3 +1,6 @@
+[toml-schema]
+location = "../../schemas/vendor.schema.tosd"
+
 [vendor]
 id = "1faa8d1d-2e2e-40db-a578-81d21af4f1ca"
 name = "MClimate"

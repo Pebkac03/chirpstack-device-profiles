@@ -1,3 +1,6 @@
+[toml-schema]
+location = "../../schemas/vendor.schema.tosd"
+
 [vendor]
 id = "49d699fa-b7e8-46b6-89b0-89b93ed460a4"
 name = "Seeed Technology Co Ltd"
