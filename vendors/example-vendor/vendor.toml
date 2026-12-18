@@ -8,7 +8,7 @@ name = "Example vendor"
 # LoRa Alliance assigned Vendor ID.
 #
 # See also:
-# ttps://resources.lora-alliance.org/document/lora-alliance-vendor-id-20230915
+# https://resources.lora-alliance.org/document/lora-alliance-vendor-id-20230915
 vendor_id = 0
 
 # OUIs owned by vendor (optional).
