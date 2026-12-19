@@ -1,0 +1,69 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"title": "Generated Schema",
+	"type": "object",
+	"properties": {
+		"data": {
+			"type": "object",
+			"properties": {
+				"value": {
+					"type": "integer"
+				},
+				"reverseFlow": {
+					"type": "integer"
+				},
+				"alarm": {
+					"type": "object",
+					"properties": {
+						"waterLeak": {
+							"type": "boolean"
+						},
+						"wrongInstallation": {
+							"type": "boolean"
+						},
+						"overflow": {
+							"type": "boolean"
+						},
+						"burst": {
+							"type": "boolean"
+						},
+						"reverseFlow": {
+							"type": "boolean"
+						},
+						"lowBattery": {
+							"type": "boolean"
+						}
+					},
+					"required": [
+						"waterLeak",
+						"wrongInstallation",
+						"overflow",
+						"burst",
+						"reverseFlow",
+						"lowBattery"
+					]
+				},
+				"diameter": {
+					"type": "integer"
+				},
+				"medium": {
+					"type": "integer"
+				},
+				"temperature": {
+					"type": "number"
+				}
+			},
+			"required": [
+				"value",
+				"reverseFlow",
+				"alarm",
+				"diameter",
+				"medium",
+				"temperature"
+			]
+		}
+	},
+	"required": [
+		"data"
+	]
+}
