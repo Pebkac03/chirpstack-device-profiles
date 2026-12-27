@@ -1,1 +1,55 @@
-[]
+[
+	{
+		"name": "Test T1000 A",
+		"input": {
+			"bytes": [
+				17,
+				1,
+				0,
+				0,
+				0,
+				107,
+				49,
+				69,
+				181,
+				128,
+				0,
+				128,
+				0,
+				74
+			]
+		},
+		"expected": {
+			"data": {
+				"valid": true,
+				"err": 0,
+				"payload": "11010000006b3145b5800080004a",
+				"messages": [
+					[
+						{
+							"measurementId": "3576",
+							"timestamp": 1798391221000,
+							"type": "Positioning Status",
+							"measurementValue": {
+								"id": 1,
+								"statusName": "The GNSS scan timed out."
+							}
+						},
+						{
+							"timestamp": 1798391221000,
+							"measurementId": "4200",
+							"type": "Event Status",
+							"measurementValue": []
+						},
+						{
+							"timestamp": 1798391221000,
+							"measurementId": "3000",
+							"type": "Battery",
+							"measurementValue": 74
+						}
+					]
+				]
+			}
+		}
+	}
+]
