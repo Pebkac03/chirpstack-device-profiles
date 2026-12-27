@@ -11,7 +11,7 @@ profiles = [
     "EU868-1_0_3.toml",
     "US915-1_0_3.toml",
 ]
-codec = "SenseCAP_LoRaWAN_V4_Decoder.js"
+codec = "SenseCAP-T1000-AB.js"
 
 [[device.firmware]]
 version = "2.5"
@@ -23,7 +23,7 @@ profiles = [
     "IN865-1_0_3.toml",
     "KR920-1_0_3.toml",
 ]
-codec = "SenseCAP_LoRaWAN_V4_Decoder.js"
+codec = "SenseCAP-T1000-AB.js"
 
 [device.metadata]
 product_url = "https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-A-p-5697.html"
