@@ -19,7 +19,7 @@ async function json5_to_json() {
         continue;
       }
     }
-    // writeFile("./vendors/" + file, JSON.stringify(content, null, "  "));
+    writeFile("./vendors/" + file, JSON.stringify(content, null, "  "));
     fixedFileCounter += 1;
   }
   console.log(`fixed ${fixedFileCounter}`);
