@@ -1,7 +1,9 @@
 {
   "private": true,
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "json_lint": "pnpm eslint \"**/*.json\"",
+    "json5_to_json": "tsx scripts/json5_to_json.ts",
+    "test": "tsx test/has_json_schema_ref.ts",
     "gen_supported_devices": "tsx scripts/gen_supported_devices.ts"
   },
   "devEngines": {
@@ -13,10 +15,17 @@
   },
   "type": "module",
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@eslint/json": "^2.1.2",
     "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
     "fs": "0.0.1-security",
+    "globals": "^17.15.1",
+    "jiti": "^2.7.0",
+    "json5": "^2.2.3",
     "markdown-table": "^3.1.0",
     "toml": "^5.0.1",
-    "tsx": "^4.23.16"
+    "tsx": "^4.23.16",
+    "typescript-eslint": "^8.77.0"
   }
 }
