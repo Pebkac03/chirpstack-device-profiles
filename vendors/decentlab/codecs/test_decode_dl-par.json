@@ -22,7 +22,7 @@
         "photosynthetically_active_radiation": {
           "displayName": "Photosynthetically active radiation",
           "value": 48.065185546875,
-          "unit": "\u00b5mol\u22c5m\u207b\u00b2\u22c5s\u207b\u00b9"
+          "unit": "µmol⋅m⁻²⋅s⁻¹"
         },
         "battery_voltage": {
           "displayName": "Battery voltage",

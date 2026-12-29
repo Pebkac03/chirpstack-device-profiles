@@ -24,12 +24,12 @@
         "temperature_target": {
           "displayName": "Temperature target",
           "value": 27.3,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "temperature_head": {
           "displayName": "Temperature head",
           "value": 22,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "battery_voltage": {
           "displayName": "Battery voltage",

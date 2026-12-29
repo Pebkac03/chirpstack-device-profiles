@@ -44,7 +44,7 @@
         "air_temperature": {
           "displayName": "Air temperature",
           "value": 24.35660461425781,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "air_humidity": {
           "displayName": "Air humidity",
@@ -54,7 +54,7 @@
         "barometer_temperature": {
           "displayName": "Barometer temperature",
           "value": 24.05,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "barometric_pressure": {
           "displayName": "Barometric pressure",
@@ -74,7 +74,7 @@
         "co2_sensor_temperature": {
           "displayName": "CO2 sensor temperature",
           "value": 23.95,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "capacitor_voltage_1": {
           "displayName": "Capacitor voltage 1",
@@ -135,7 +135,7 @@
         "air_temperature": {
           "displayName": "Air temperature",
           "value": 24.35660461425781,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "air_humidity": {
           "displayName": "Air humidity",
@@ -145,7 +145,7 @@
         "barometer_temperature": {
           "displayName": "Barometer temperature",
           "value": 24.05,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "barometric_pressure": {
           "displayName": "Barometric pressure",

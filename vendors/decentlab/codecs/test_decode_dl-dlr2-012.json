@@ -24,7 +24,7 @@
         "strain_gauge": {
           "displayName": "Strain gauge",
           "value": 1713.0065082323433,
-          "unit": "\u00b5m\u22c5m\u207b\u00b9"
+          "unit": "µm⋅m⁻¹"
         },
         "battery_voltage": {
           "displayName": "Battery voltage",

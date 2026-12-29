@@ -2,7 +2,9 @@
   {
     "name": "Test decode temperature",
     "input": {
-      "bytes": [21]
+      "bytes": [
+        21
+      ]
     },
     "expected": {
       "data": {

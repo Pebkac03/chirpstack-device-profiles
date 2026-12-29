@@ -51,22 +51,22 @@
         "pm1_0_mass_concentration": {
           "displayName": "PM1.0 mass concentration",
           "value": 3.7,
-          "unit": "\u00b5g\u22c5m\u207b\u00b3"
+          "unit": "µg⋅m⁻³"
         },
         "pm2_5_mass_concentration": {
           "displayName": "PM2.5 mass concentration",
           "value": 3.9,
-          "unit": "\u00b5g\u22c5m\u207b\u00b3"
+          "unit": "µg⋅m⁻³"
         },
         "pm4_mass_concentration": {
           "displayName": "PM4 mass concentration",
           "value": 3.9,
-          "unit": "\u00b5g\u22c5m\u207b\u00b3"
+          "unit": "µg⋅m⁻³"
         },
         "pm10_mass_concentration": {
           "displayName": "PM10 mass concentration",
           "value": 3.9,
-          "unit": "\u00b5g\u22c5m\u207b\u00b3"
+          "unit": "µg⋅m⁻³"
         },
         "typical_particle_size": {
           "displayName": "Typical particle size",
@@ -76,32 +76,32 @@
         "pm0_5_number_concentration": {
           "displayName": "PM0.5 number concentration",
           "value": 26.3,
-          "unit": "1\u22c5cm\u207b\u00b3"
+          "unit": "1⋅cm⁻³"
         },
         "pm1_0_number_concentration": {
           "displayName": "PM1.0 number concentration",
           "value": 30,
-          "unit": "1\u22c5cm\u207b\u00b3"
+          "unit": "1⋅cm⁻³"
         },
         "pm2_5_number_concentration": {
           "displayName": "PM2.5 number concentration",
           "value": 30.1,
-          "unit": "1\u22c5cm\u207b\u00b3"
+          "unit": "1⋅cm⁻³"
         },
         "pm4_number_concentration": {
           "displayName": "PM4 number concentration",
           "value": 30.1,
-          "unit": "1\u22c5cm\u207b\u00b3"
+          "unit": "1⋅cm⁻³"
         },
         "pm10_number_concentration": {
           "displayName": "PM10 number concentration",
           "value": 30.1,
-          "unit": "1\u22c5cm\u207b\u00b3"
+          "unit": "1⋅cm⁻³"
         },
         "air_temperature": {
           "displayName": "Air temperature",
           "value": 24.35660461425781,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "air_humidity": {
           "displayName": "Air humidity",
@@ -148,7 +148,7 @@
         "air_temperature": {
           "displayName": "Air temperature",
           "value": 24.35660461425781,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "air_humidity": {
           "displayName": "Air humidity",

@@ -34,7 +34,7 @@
         "temperature": {
           "displayName": "Temperature",
           "value": 22.78,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "sludge_blanket": {
           "displayName": "Sludge blanket",
@@ -44,7 +44,7 @@
         "suspended_solid": {
           "displayName": "Suspended solid",
           "value": 2.42,
-          "unit": "g\u22c5L\u207b\u00b9"
+          "unit": "g⋅L⁻¹"
         },
         "turbidity": {
           "displayName": "Turbidity",

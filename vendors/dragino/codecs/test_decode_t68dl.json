@@ -3,7 +3,17 @@
     "name": "Test decode Dragino T68DL real-time data (fPort 2)",
     "input": {
       "fPort": 2,
-      "bytes": [14, 28, 9, 246, 0, 101, 83, 241, 0]
+      "bytes": [
+        14,
+        28,
+        9,
+        246,
+        0,
+        101,
+        83,
+        241,
+        0
+      ]
     },
     "expected": {
       "data": {
@@ -20,7 +30,17 @@
     "name": "Test decode Dragino T68DL negative temperature with alarm flag (fPort 2)",
     "input": {
       "fPort": 2,
-      "bytes": [14, 28, 253, 238, 2, 101, 83, 241, 0]
+      "bytes": [
+        14,
+        28,
+        253,
+        238,
+        2,
+        101,
+        83,
+        241,
+        0
+      ]
     },
     "expected": {
       "data": {
@@ -37,7 +57,19 @@
     "name": "Test decode Dragino T68DL datalog (fPort 3)",
     "input": {
       "fPort": 3,
-      "bytes": [0, 0, 0, 0, 9, 246, 0, 101, 83, 241, 0]
+      "bytes": [
+        0,
+        0,
+        0,
+        0,
+        9,
+        246,
+        0,
+        101,
+        83,
+        241,
+        0
+      ]
     },
     "expected": {
       "data": {
@@ -51,7 +83,15 @@
     "name": "Test decode Dragino T68DL device status (fPort 5)",
     "input": {
       "fPort": 5,
-      "bytes": [52, 1, 0, 1, 255, 14, 28]
+      "bytes": [
+        52,
+        1,
+        0,
+        1,
+        255,
+        14,
+        28
+      ]
     },
     "expected": {
       "data": {

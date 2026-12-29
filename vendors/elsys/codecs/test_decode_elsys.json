@@ -3,7 +3,13 @@
     "name": "Test decode temperature and humidity",
     "input": {
       "fPort": 5,
-      "bytes": [1, 0, 234, 2, 55]
+      "bytes": [
+        1,
+        0,
+        234,
+        2,
+        55
+      ]
     },
     "expected": {
       "data": {
@@ -16,7 +22,16 @@
     "name": "Test decode temperature, humidity and VDD",
     "input": {
       "fPort": 5,
-      "bytes": [1, 0, 198, 2, 42, 7, 14, 10]
+      "bytes": [
+        1,
+        0,
+        198,
+        2,
+        42,
+        7,
+        14,
+        10
+      ]
     },
     "expected": {
       "data": {
@@ -30,11 +45,17 @@
     "name": "Test decode negative temperature",
     "input": {
       "fPort": 5,
-      "bytes": [1, 255, 206, 2, 80]
+      "bytes": [
+        1,
+        255,
+        206,
+        2,
+        80
+      ]
     },
     "expected": {
       "data": {
-        "temperature": -5.0,
+        "temperature": -5,
         "humidity": 80
       }
     }
@@ -43,12 +64,19 @@
     "name": "Test decode external temperature (DS18B20)",
     "input": {
       "fPort": 5,
-      "bytes": [1, 0, 200, 12, 0, 150]
+      "bytes": [
+        1,
+        0,
+        200,
+        12,
+        0,
+        150
+      ]
     },
     "expected": {
       "data": {
-        "temperature": 20.0,
-        "externalTemperature": 15.0
+        "temperature": 20,
+        "externalTemperature": 15
       }
     }
   },
@@ -56,11 +84,18 @@
     "name": "Test decode analog input",
     "input": {
       "fPort": 5,
-      "bytes": [1, 0, 180, 8, 19, 136]
+      "bytes": [
+        1,
+        0,
+        180,
+        8,
+        19,
+        136
+      ]
     },
     "expected": {
       "data": {
-        "temperature": 18.0,
+        "temperature": 18,
         "analog1": 5000
       }
     }
@@ -69,7 +104,13 @@
     "name": "Test decode pressure",
     "input": {
       "fPort": 5,
-      "bytes": [20, 0, 15, 92, 168]
+      "bytes": [
+        20,
+        0,
+        15,
+        92,
+        168
+      ]
     },
     "expected": {
       "data": {
@@ -81,11 +122,17 @@
     "name": "Test decode digital input",
     "input": {
       "fPort": 5,
-      "bytes": [1, 0, 210, 13, 1]
+      "bytes": [
+        1,
+        0,
+        210,
+        13,
+        1
+      ]
     },
     "expected": {
       "data": {
-        "temperature": 21.0,
+        "temperature": 21,
         "digital": 1
       }
     }
@@ -94,7 +141,11 @@
     "name": "Test decode pulse counter",
     "input": {
       "fPort": 5,
-      "bytes": [10, 0, 42]
+      "bytes": [
+        10,
+        0,
+        42
+      ]
     },
     "expected": {
       "data": {
@@ -139,7 +190,18 @@
     "name": "Test decode EMS Lite payload",
     "input": {
       "fPort": 5,
-      "bytes": [1, 0, 215, 2, 45, 18, 1, 7, 14, 24]
+      "bytes": [
+        1,
+        0,
+        215,
+        2,
+        45,
+        18,
+        1,
+        7,
+        14,
+        24
+      ]
     },
     "expected": {
       "data": {

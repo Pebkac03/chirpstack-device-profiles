@@ -45,7 +45,7 @@
         "air_temperature": {
           "displayName": "Air temperature",
           "value": 27.67833981841764,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "air_humidity": {
           "displayName": "Air humidity",
@@ -135,7 +135,7 @@
         "air_temperature": {
           "displayName": "Air temperature",
           "value": 27.67833981841764,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "air_humidity": {
           "displayName": "Air humidity",

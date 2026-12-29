@@ -3,7 +3,13 @@
     "name": "Test decode header only (timer event)",
     "input": {
       "fPort": 10,
-      "bytes": [0, 0, 0, 12, 246]
+      "bytes": [
+        0,
+        0,
+        0,
+        12,
+        246
+      ]
     },
     "expected": {
       "data": {
@@ -16,7 +22,13 @@
     "name": "Test decode header only (undefined event)",
     "input": {
       "fPort": 10,
-      "bytes": [255, 0, 0, 12, 192]
+      "bytes": [
+        255,
+        0,
+        0,
+        12,
+        192
+      ]
     },
     "expected": {
       "data": {
@@ -29,7 +41,15 @@
     "name": "Test decode binary input (user button event)",
     "input": {
       "fPort": 10,
-      "bytes": [1, 0, 0, 12, 192, 0, 3]
+      "bytes": [
+        1,
+        0,
+        0,
+        12,
+        192,
+        0,
+        3
+      ]
     },
     "expected": {
       "data": {
@@ -43,7 +63,16 @@
     "name": "Test decode positive temperature",
     "input": {
       "fPort": 10,
-      "bytes": [0, 0, 0, 13, 136, 2, 0, 200]
+      "bytes": [
+        0,
+        0,
+        0,
+        13,
+        136,
+        2,
+        0,
+        200
+      ]
     },
     "expected": {
       "data": {
@@ -57,7 +86,16 @@
     "name": "Test decode negative temperature",
     "input": {
       "fPort": 10,
-      "bytes": [0, 0, 0, 13, 136, 2, 255, 56]
+      "bytes": [
+        0,
+        0,
+        0,
+        13,
+        136,
+        2,
+        255,
+        56
+      ]
     },
     "expected": {
       "data": {
@@ -71,7 +109,17 @@
     "name": "Test decode temperature and relative humidity",
     "input": {
       "fPort": 10,
-      "bytes": [0, 0, 0, 13, 136, 3, 0, 200, 55]
+      "bytes": [
+        0,
+        0,
+        0,
+        13,
+        136,
+        3,
+        0,
+        200,
+        55
+      ]
     },
     "expected": {
       "data": {
@@ -86,7 +134,15 @@
     "name": "Test decode battery indicator (okay)",
     "input": {
       "fPort": 10,
-      "bytes": [0, 0, 0, 13, 136, 7, 2]
+      "bytes": [
+        0,
+        0,
+        0,
+        13,
+        136,
+        7,
+        2
+      ]
     },
     "expected": {
       "data": {
@@ -100,7 +156,14 @@
     "name": "Test decode unknown data type",
     "input": {
       "fPort": 10,
-      "bytes": [0, 0, 0, 13, 136, 238]
+      "bytes": [
+        0,
+        0,
+        0,
+        13,
+        136,
+        238
+      ]
     },
     "expected": {
       "data": {
@@ -112,7 +175,12 @@
     "name": "Test decode not enough data",
     "input": {
       "fPort": 10,
-      "bytes": [0, 0, 0, 12]
+      "bytes": [
+        0,
+        0,
+        0,
+        12
+      ]
     },
     "expected": {
       "data": {
@@ -124,7 +192,13 @@
     "name": "Test decode wrong port number",
     "input": {
       "fPort": 1,
-      "bytes": [0, 0, 0, 12, 192]
+      "bytes": [
+        0,
+        0,
+        0,
+        12,
+        192
+      ]
     },
     "expected": {
       "data": {

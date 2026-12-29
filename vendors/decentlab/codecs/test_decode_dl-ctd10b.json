@@ -33,12 +33,12 @@
         "temperature": {
           "displayName": "Temperature",
           "value": 12.9,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "electrical_conductivity": {
           "displayName": "Electrical conductivity",
           "value": 200,
-          "unit": "\u00b5S\u22c5cm\u207b\u00b9"
+          "unit": "µS⋅cm⁻¹"
         },
         "freezing_flag": {
           "displayName": "Freezing flag",

@@ -1,7 +1,13 @@
 [
   {
     "name": "downlink is unsupported",
-    "input": {"data": {}},
-    "expected": {"errors": ["S2108 downlink is not supported"]}
+    "input": {
+      "data": {}
+    },
+    "expected": {
+      "errors": [
+        "S2108 downlink is not supported"
+      ]
+    }
   }
 ]

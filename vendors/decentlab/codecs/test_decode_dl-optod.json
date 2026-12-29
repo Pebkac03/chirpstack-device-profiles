@@ -34,7 +34,7 @@
         "temperature": {
           "displayName": "Temperature",
           "value": 21.46,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "oxygen_saturation": {
           "displayName": "Oxygen saturation",
@@ -44,7 +44,7 @@
         "oxygen_concentration": {
           "displayName": "Oxygen concentration",
           "value": 8.69,
-          "unit": "mg\u22c5L\u207b\u00b9"
+          "unit": "mg⋅L⁻¹"
         },
         "oxygen_concentration_alt": {
           "displayName": "Oxygen concentration (alt)",

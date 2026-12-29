@@ -86,32 +86,32 @@
         "temperature_at_level_0": {
           "displayName": "Temperature at level 0",
           "value": 18.57,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "temperature_at_level_1": {
           "displayName": "Temperature at level 1",
           "value": 19.15,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "temperature_at_level_2": {
           "displayName": "Temperature at level 2",
           "value": 18.65,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "temperature_at_level_3": {
           "displayName": "Temperature at level 3",
           "value": 19,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "temperature_at_level_4": {
           "displayName": "Temperature at level 4",
           "value": 19,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "temperature_at_level_5": {
           "displayName": "Temperature at level 5",
           "value": 18.94,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "salinity_at_level_0": {
           "displayName": "Salinity at level 0",

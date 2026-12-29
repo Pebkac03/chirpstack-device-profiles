@@ -34,12 +34,12 @@
         "photosynthetically_active_radiation": {
           "displayName": "Photosynthetically active radiation",
           "value": 183,
-          "unit": "\u00b5mol\u22c5m\u207b\u00b2\u22c5s\u207b\u00b9"
+          "unit": "µmol⋅m⁻²⋅s⁻¹"
         },
         "air_temperature": {
           "displayName": "Air temperature",
           "value": 23.36,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "air_humidity": {
           "displayName": "Air humidity",
@@ -64,7 +64,7 @@
         "dew_point": {
           "displayName": "Dew point",
           "value": 3.68,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "battery_voltage": {
           "displayName": "Battery voltage",

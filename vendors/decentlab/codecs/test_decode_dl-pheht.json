@@ -34,7 +34,7 @@
         "temperature": {
           "displayName": "Temperature",
           "value": 21.14,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "ph": {
           "displayName": "pH",

@@ -22,7 +22,7 @@
         "leaf_temperature": {
           "displayName": "Leaf temperature",
           "value": 27,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "battery_voltage": {
           "displayName": "Battery voltage",

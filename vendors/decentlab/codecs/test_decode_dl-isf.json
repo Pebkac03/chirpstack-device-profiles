@@ -52,17 +52,17 @@
         "sap_flow": {
           "displayName": "Sap flow",
           "value": -0.192,
-          "unit": "l\u22c5h\u207b\u00b9"
+          "unit": "l⋅h⁻¹"
         },
         "heat_velocity_outer": {
           "displayName": "Heat velocity (outer)",
           "value": -2.208,
-          "unit": "cm\u22c5h\u207b\u00b9"
+          "unit": "cm⋅h⁻¹"
         },
         "heat_velocity_inner": {
           "displayName": "Heat velocity (inner)",
           "value": 0.144,
-          "unit": "cm\u22c5h\u207b\u00b9"
+          "unit": "cm⋅h⁻¹"
         },
         "alpha_outer": {
           "displayName": "Alpha (outer)",
@@ -93,7 +93,7 @@
         "temperature_outer": {
           "displayName": "Temperature (outer)",
           "value": -4.36,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "max_voltage": {
           "displayName": "Max voltage",

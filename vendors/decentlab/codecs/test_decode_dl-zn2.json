@@ -28,12 +28,12 @@
         "dendrometer_a_position": {
           "displayName": "Dendrometer A Position",
           "value": 976.9296646118164,
-          "unit": "\u00b5m"
+          "unit": "µm"
         },
         "dendrometer_b_position": {
           "displayName": "Dendrometer B Position",
           "value": 11259.996891021729,
-          "unit": "\u00b5m"
+          "unit": "µm"
         },
         "battery_voltage": {
           "displayName": "Battery voltage",

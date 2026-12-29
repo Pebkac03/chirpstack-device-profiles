@@ -4,11 +4,18 @@
     "input": {
       "data": {
         "Type": "Config",
-        "Config": { "Param": "restart", "Value": 1 }
+        "Config": {
+          "Param": "restart",
+          "Value": 1
+        }
       }
     },
     "expected": {
-      "bytes": [255, 11, 1]
+      "bytes": [
+        255,
+        11,
+        1
+      ]
     }
   },
   {
@@ -16,11 +23,19 @@
     "input": {
       "data": {
         "Type": "Config",
-        "Config": { "Param": "currentLimitFallback", "Value": 100 }
+        "Config": {
+          "Param": "currentLimitFallback",
+          "Value": 100
+        }
       }
     },
     "expected": {
-      "bytes": [255, 50, 0, 100]
+      "bytes": [
+        255,
+        50,
+        0,
+        100
+      ]
     }
   },
   {
@@ -28,11 +43,18 @@
     "input": {
       "data": {
         "Type": "Config",
-        "Config": { "Param": "digitalInput", "Value": 1 }
+        "Config": {
+          "Param": "digitalInput",
+          "Value": 1
+        }
       }
     },
     "expected": {
-      "bytes": [8, 71, 1]
+      "bytes": [
+        8,
+        71,
+        1
+      ]
     }
   },
   {
@@ -40,11 +62,19 @@
     "input": {
       "data": {
         "Type": "Dynamic",
-        "Dynamic": { "Param": "currentLimit", "Value": 1000 }
+        "Dynamic": {
+          "Param": "currentLimit",
+          "Value": 1000
+        }
       }
     },
     "expected": {
-      "bytes": [1, 50, 3, 232]
+      "bytes": [
+        1,
+        50,
+        3,
+        232
+      ]
     }
   },
   {
@@ -52,11 +82,19 @@
     "input": {
       "data": {
         "Type": "Dynamic",
-        "Dynamic": { "Param": "powerLimit", "Value": 5000 }
+        "Dynamic": {
+          "Param": "powerLimit",
+          "Value": 5000
+        }
       }
     },
     "expected": {
-      "bytes": [1, 52, 19, 136]
+      "bytes": [
+        1,
+        52,
+        19,
+        136
+      ]
     }
   },
   {
@@ -64,11 +102,18 @@
     "input": {
       "data": {
         "Type": "Relay",
-        "Relay": { "Param": "relayCommand", "Value": 1 }
+        "Relay": {
+          "Param": "relayCommand",
+          "Value": 1
+        }
       }
     },
     "expected": {
-      "bytes": [7, 72, 1]
+      "bytes": [
+        7,
+        72,
+        1
+      ]
     }
   },
   {
@@ -76,11 +121,18 @@
     "input": {
       "data": {
         "Type": "Relay",
-        "Relay": { "Param": "relayCommand", "Value": 0 }
+        "Relay": {
+          "Param": "relayCommand",
+          "Value": 0
+        }
       }
     },
     "expected": {
-      "bytes": [7, 72, 0]
+      "bytes": [
+        7,
+        72,
+        0
+      ]
     }
   },
   {
@@ -88,11 +140,18 @@
     "input": {
       "data": {
         "Type": "Relay",
-        "Relay": { "Param": "controlMode", "Value": 1 }
+        "Relay": {
+          "Param": "controlMode",
+          "Value": 1
+        }
       }
     },
     "expected": {
-      "bytes": [7, 71, 1]
+      "bytes": [
+        7,
+        71,
+        1
+      ]
     }
   },
   {
@@ -104,12 +163,31 @@
           "Interval": 10,
           "Mode": 0,
           "Status": 1,
-          "Measurement": ["voltageL1N", "currentL1", "activePowerL1"]
+          "Measurement": [
+            "voltageL1N",
+            "currentL1",
+            "activePowerL1"
+          ]
         }
       }
     },
     "expected": {
-      "bytes": [255, 20, 10, 255, 21, 0, 255, 22, 1, 255, 23, 12, 16, 20]
+      "bytes": [
+        255,
+        20,
+        10,
+        255,
+        21,
+        0,
+        255,
+        22,
+        1,
+        255,
+        23,
+        12,
+        16,
+        20
+      ]
     }
   },
   {
@@ -117,11 +195,21 @@
     "input": {
       "data": {
         "Type": "RequestSettings",
-        "RequestSettings": ["currentLimitFallback", "voltageLimitFallback"]
+        "RequestSettings": [
+          "currentLimitFallback",
+          "voltageLimitFallback"
+        ]
       }
     },
     "expected": {
-      "bytes": [2, 11, 60, 2, 11, 61]
+      "bytes": [
+        2,
+        11,
+        60,
+        2,
+        11,
+        61
+      ]
     }
   }
 ]

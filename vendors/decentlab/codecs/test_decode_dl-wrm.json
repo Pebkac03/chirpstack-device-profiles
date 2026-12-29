@@ -28,7 +28,7 @@
         "air_temperature": {
           "displayName": "Air temperature",
           "value": 23.787670710307466,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "air_humidity": {
           "displayName": "Air humidity",
@@ -38,12 +38,12 @@
         "surface_temperature": {
           "displayName": "Surface temperature",
           "value": 27.3,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "head_temperature": {
           "displayName": "Head temperature",
           "value": 22,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "battery_voltage": {
           "displayName": "Battery voltage",

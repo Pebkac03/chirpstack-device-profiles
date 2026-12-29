@@ -3,7 +3,16 @@
     "name": "Real device uplink (fPort 2, 1310 mm)",
     "input": {
       "fPort": 2,
-      "bytes": [12, 252, 5, 30, 0, 12, 204, 1]
+      "bytes": [
+        12,
+        252,
+        5,
+        30,
+        0,
+        12,
+        204,
+        1
+      ]
     },
     "expected": {
       "data": {
@@ -20,7 +29,16 @@
     "name": "Real device uplink (fPort 2, 1311 mm)",
     "input": {
       "fPort": 2,
-      "bytes": [12, 252, 5, 31, 0, 12, 204, 1]
+      "bytes": [
+        12,
+        252,
+        5,
+        31,
+        0,
+        12,
+        204,
+        1
+      ]
     },
     "expected": {
       "data": {
@@ -37,7 +55,15 @@
     "name": "Real device status (fPort 5, firmware 1.1.0)",
     "input": {
       "fPort": 5,
-      "bytes": [40, 1, 16, 1, 0, 12, 252]
+      "bytes": [
+        40,
+        1,
+        16,
+        1,
+        0,
+        12,
+        252
+      ]
     },
     "expected": {
       "data": {
@@ -53,10 +79,16 @@
     "name": "Unsupported fPort",
     "input": {
       "fPort": 1,
-      "bytes": [1, 2, 3]
+      "bytes": [
+        1,
+        2,
+        3
+      ]
     },
     "expected": {
-      "errors": ["Unsupported fPort: 1"]
+      "errors": [
+        "Unsupported fPort: 1"
+      ]
     }
   }
 ]

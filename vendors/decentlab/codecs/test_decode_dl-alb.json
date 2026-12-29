@@ -24,12 +24,12 @@
         "incoming_radiation": {
           "displayName": "Incoming radiation",
           "value": 15.3,
-          "unit": "W\u22c5m\u207b\u00b2"
+          "unit": "W⋅m⁻²"
         },
         "reflected_radiation": {
           "displayName": "Reflected radiation",
           "value": 3.4,
-          "unit": "W\u22c5m\u207b\u00b2"
+          "unit": "W⋅m⁻²"
         },
         "albedo": {
           "displayName": "albedo",

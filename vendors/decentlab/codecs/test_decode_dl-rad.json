@@ -33,7 +33,7 @@
         "temperature": {
           "displayName": "Temperature",
           "value": 22.3,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "reliability": {
           "displayName": "Reliability",

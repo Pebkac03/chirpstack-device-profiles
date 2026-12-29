@@ -44,12 +44,12 @@
         "elongation": {
           "displayName": "Elongation",
           "value": 0.6988257799379214,
-          "unit": "\u00b5m"
+          "unit": "µm"
         },
         "strain": {
           "displayName": "Strain",
           "value": 10.588269392998809,
-          "unit": "\u00b5m\u22c5m\u207b\u00b9"
+          "unit": "µm⋅m⁻¹"
         },
         "battery_voltage": {
           "displayName": "Battery voltage",

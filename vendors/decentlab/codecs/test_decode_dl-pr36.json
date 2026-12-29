@@ -29,7 +29,7 @@
         "temperature": {
           "displayName": "Temperature",
           "value": 23.50390625,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "battery_voltage": {
           "displayName": "Battery voltage",

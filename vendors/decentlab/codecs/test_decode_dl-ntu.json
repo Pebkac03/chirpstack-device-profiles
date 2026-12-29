@@ -34,7 +34,7 @@
         "temperature": {
           "displayName": "Temperature",
           "value": 21.81,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "turbidity_in_ntu": {
           "displayName": "Turbidity in NTU",
@@ -49,7 +49,7 @@
         "turbidity_in_mg_l": {
           "displayName": "Turbidity in mg/L",
           "value": 56.3,
-          "unit": "mg\u22c5L\u207b\u00b9"
+          "unit": "mg⋅L⁻¹"
         },
         "battery_voltage": {
           "displayName": "Battery voltage",

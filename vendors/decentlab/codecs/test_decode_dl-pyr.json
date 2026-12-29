@@ -22,7 +22,7 @@
         "total_solar_radiation": {
           "displayName": "Total solar radiation",
           "value": 48.065185546875,
-          "unit": "W\u22c5m\u207b\u00b2"
+          "unit": "W⋅m⁻²"
         },
         "battery_voltage": {
           "displayName": "Battery voltage",

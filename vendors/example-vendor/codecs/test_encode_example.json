@@ -7,7 +7,9 @@
       }
     },
     "expected": {
-      "bytes": [22]
+      "bytes": [
+        22
+      ]
     }
   }
 ]

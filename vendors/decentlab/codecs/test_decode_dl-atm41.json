@@ -54,7 +54,7 @@
         "solar_radiation": {
           "displayName": "Solar radiation",
           "value": 10,
-          "unit": "W\u22c5m\u207b\u00b2"
+          "unit": "W⋅m⁻²"
         },
         "precipitation": {
           "displayName": "Precipitation",
@@ -73,22 +73,22 @@
         "wind_speed": {
           "displayName": "Wind speed",
           "value": 0.09,
-          "unit": "m\u22c5s\u207b\u00b9"
+          "unit": "m⋅s⁻¹"
         },
         "wind_direction": {
           "displayName": "Wind direction",
           "value": 29.9,
-          "unit": "\u00b0"
+          "unit": "°"
         },
         "maximum_wind_speed": {
           "displayName": "Maximum wind speed",
           "value": 0.2,
-          "unit": "m\u22c5s\u207b\u00b9"
+          "unit": "m⋅s⁻¹"
         },
         "air_temperature": {
           "displayName": "Air temperature",
           "value": 26.4,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "vapor_pressure": {
           "displayName": "Vapor pressure",
@@ -108,32 +108,32 @@
         "sensor_temperature_internal": {
           "displayName": "Sensor temperature (internal)",
           "value": 26.5,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "x_orientation_angle": {
           "displayName": "X orientation angle",
           "value": 0.2,
-          "unit": "\u00b0"
+          "unit": "°"
         },
         "y_orientation_angle": {
           "displayName": "Y orientation angle",
           "value": -2.4,
-          "unit": "\u00b0"
+          "unit": "°"
         },
         "compass_heading": {
           "displayName": "Compass heading",
           "value": 86,
-          "unit": "\u00b0"
+          "unit": "°"
         },
         "north_wind_speed": {
           "displayName": "North wind speed",
           "value": 0.08,
-          "unit": "m\u22c5s\u207b\u00b9"
+          "unit": "m⋅s⁻¹"
         },
         "east_wind_speed": {
           "displayName": "East wind speed",
           "value": 0.04,
-          "unit": "m\u22c5s\u207b\u00b9"
+          "unit": "m⋅s⁻¹"
         },
         "battery_voltage": {
           "displayName": "Battery voltage",

@@ -30,17 +30,17 @@
         "volumetric_water_content": {
           "displayName": "Volumetric water content",
           "value": 0.006886900000000029,
-          "unit": "m\u00b3\u22c5m\u207b\u00b3"
+          "unit": "m³⋅m⁻³"
         },
         "soil_temperature": {
           "displayName": "Soil temperature",
           "value": 31.7,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "electrical_conductivity": {
           "displayName": "Electrical conductivity",
           "value": 0,
-          "unit": "\u00b5S\u22c5cm\u207b\u00b9"
+          "unit": "µS⋅cm⁻¹"
         },
         "battery_voltage": {
           "displayName": "Battery voltage",

@@ -28,12 +28,12 @@
         "thermistor_resistance": {
           "displayName": "Thermistor resistance",
           "value": 115020.68221552655,
-          "unit": "\u03a9"
+          "unit": "Ω"
         },
         "temperature": {
           "displayName": "Temperature",
           "value": 22.028848392450755,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "battery_voltage": {
           "displayName": "Battery voltage",

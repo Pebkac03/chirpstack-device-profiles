@@ -29,7 +29,7 @@
         "soil_temperature": {
           "displayName": "Soil temperature",
           "value": 16.1,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "battery_voltage": {
           "displayName": "Battery voltage",

@@ -33,17 +33,17 @@
         "temperature_electronics": {
           "displayName": "Temperature (electronics)",
           "value": 23.5234375,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "temperature_pt1000": {
           "displayName": "Temperature (PT1000)",
           "value": 23.50390625,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "electrical_conductivity": {
           "displayName": "Electrical conductivity",
           "value": 0.005859375,
-          "unit": "mS\u22c5cm\u207b\u00b9"
+          "unit": "mS⋅cm⁻¹"
         },
         "battery_voltage": {
           "displayName": "Battery voltage",

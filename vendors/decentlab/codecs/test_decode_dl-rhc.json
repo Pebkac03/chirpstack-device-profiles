@@ -37,7 +37,7 @@
         "air_temperature": {
           "displayName": "Air temperature",
           "value": 15.23,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "battery_voltage": {
           "displayName": "Battery voltage",

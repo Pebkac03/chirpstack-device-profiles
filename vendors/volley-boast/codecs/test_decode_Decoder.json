@@ -3,7 +3,19 @@
     "name": "VoBo-XX Standard Payload",
     "input": {
       "fPort": 1,
-      "bytes": [0x27, 0x3e, 0xf1, 0x33, 0x64, 0x72, 0xe3, 0x0c, 0x00, 0x00, 0x00]
+      "bytes": [
+        39,
+        62,
+        241,
+        51,
+        100,
+        114,
+        227,
+        12,
+        0,
+        0,
+        0
+      ]
     },
     "expected": {
       "data": {

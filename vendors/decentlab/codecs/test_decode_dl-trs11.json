@@ -28,12 +28,12 @@
         "volumetric_water_content": {
           "displayName": "Volumetric water content",
           "value": 0.0019605699999999393,
-          "unit": "m\u00b3\u22c5m\u207b\u00b3"
+          "unit": "m³⋅m⁻³"
         },
         "soil_temperature": {
           "displayName": "Soil temperature",
           "value": 26.7,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "battery_voltage": {
           "displayName": "Battery voltage",

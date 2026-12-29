@@ -3,7 +3,19 @@
     "name": "Test decode device info frame",
     "input": {
       "fPort": 10,
-      "bytes": [33, 0, 4, 1, 2, 3, 4, 5, 6, 1, 2]
+      "bytes": [
+        33,
+        0,
+        4,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        1,
+        2
+      ]
     },
     "expected": {
       "data": {
@@ -20,7 +32,15 @@
     "name": "Test decode device state frame",
     "input": {
       "fPort": 10,
-      "bytes": [25, 1, 6, 17, 45, 1, 44]
+      "bytes": [
+        25,
+        1,
+        6,
+        17,
+        45,
+        1,
+        44
+      ]
     },
     "expected": {
       "data": {
@@ -40,7 +60,13 @@
     "name": "Test decode acceleration data frame",
     "input": {
       "fPort": 10,
-      "bytes": [30, 2, 5, 33, 90]
+      "bytes": [
+        30,
+        2,
+        5,
+        33,
+        90
+      ]
     },
     "expected": {
       "data": {
@@ -59,7 +85,12 @@
     "name": "Test decode button pressed frame",
     "input": {
       "fPort": 10,
-      "bytes": [33, 3, 1, 7]
+      "bytes": [
+        33,
+        3,
+        1,
+        7
+      ]
     },
     "expected": {
       "data": {
@@ -74,7 +105,18 @@
     "name": "Test decode config data frame",
     "input": {
       "fPort": 10,
-      "bytes": [33, 4, 3, 3, 50, 2, 70, 150, 3, 10]
+      "bytes": [
+        33,
+        4,
+        3,
+        3,
+        50,
+        2,
+        70,
+        150,
+        3,
+        10
+      ]
     },
     "expected": {
       "data": {
@@ -95,7 +137,18 @@
     "name": "Test decode wrong port number",
     "input": {
       "fPort": 1,
-      "bytes": [33, 4, 3, 3, 50, 2, 70, 150, 3, 10]
+      "bytes": [
+        33,
+        4,
+        3,
+        3,
+        50,
+        2,
+        70,
+        150,
+        3,
+        10
+      ]
     },
     "expected": {
       "data": {

@@ -1,5 +1,5 @@
 [
-    {
+  {
     "name": "factory reset",
     "input": {
       "data": {
@@ -7,7 +7,18 @@
       }
     },
     "expected": {
-      "bytes": [70, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "bytes": [
+        70,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
       "errors": [],
       "warnings": [],
       "fPort": 3

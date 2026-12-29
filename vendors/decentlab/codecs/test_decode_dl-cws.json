@@ -32,12 +32,12 @@
         "surface_temperature": {
           "displayName": "Surface temperature",
           "value": 26.79,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "air_temperature": {
           "displayName": "Air temperature",
           "value": 27.09,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "air_humidity": {
           "displayName": "Air humidity",
@@ -47,17 +47,17 @@
         "dew_point": {
           "displayName": "Dew point",
           "value": 18.68,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "angle": {
           "displayName": "Angle",
           "value": 71,
-          "unit": "\u00b0"
+          "unit": "°"
         },
         "sensor_temperature": {
           "displayName": "Sensor temperature",
           "value": 26.54,
-          "unit": "\u00b0C"
+          "unit": "°C"
         },
         "battery_voltage": {
           "displayName": "Battery voltage",
